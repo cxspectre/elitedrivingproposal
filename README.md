@@ -1,6 +1,6 @@
-# Elite Drive – Local Development
+# Driving School – Local Development
 
-This repo contains the Elite Drive marketing site and booking experience.
+This repo contains the Driving School marketing site and booking experience.
 
 ## Run Locally
 

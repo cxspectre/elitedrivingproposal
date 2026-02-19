@@ -79,7 +79,7 @@ const Home: React.FC = () => {
                           </div>
                           <span className="text-[10px] font-bold text-rose-900/60 uppercase">Rijbewijs</span>
                         </div>
-                        <div className="font-bold text-rose-900 tracking-widest text-sm">ELITE DRIVE</div>
+                        <div className="font-bold text-rose-900 tracking-widest text-sm">DRIVING SCHOOL</div>
                      </div>
                      
                      <div className="flex gap-4 mt-2">
@@ -181,7 +181,7 @@ const Home: React.FC = () => {
       <section className="py-24 bg-dark-900">
         <div className="container mx-auto px-4 sm:px-6 flex flex-col lg:flex-row items-center gap-16">
           <div className="lg:w-1/2">
-             <SectionHeader title="Waarom kiezen voor Elite Drive?" subtitle="Kwaliteit" align="left" />
+             <SectionHeader title="Waarom kiezen voor Driving School?" subtitle="Kwaliteit" align="left" />
              <div className="grid gap-8">
                 {FEATURES.map((feature, idx) => (
                   <div key={idx} className="flex gap-4">

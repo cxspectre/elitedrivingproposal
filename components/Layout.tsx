@@ -53,7 +53,7 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
              <div className="w-10 h-10 bg-brand-500 rounded-lg flex items-center justify-center text-dark-950 transform group-hover:scale-110 transition-transform shadow-lg shadow-brand-500/20">
                <CarFront size={24} strokeWidth={2.5} />
              </div>
-             <span>Elite<span className="text-brand-500">Drive</span></span>
+             <span>Driving<span className="text-brand-500">School</span></span>
           </NavLink>
 
           {/* Desktop Nav */}
@@ -134,7 +134,7 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
                  <div className="w-8 h-8 bg-brand-500 rounded-md flex items-center justify-center text-dark-950">
                    <CarFront size={18} strokeWidth={2.5} />
                  </div>
-                 <span>Elite<span className="text-brand-500">Drive</span></span>
+                 <span>Driving<span className="text-brand-500">School</span></span>
               </div>
               <p className="text-slate-400 text-sm leading-relaxed mb-6">
                 Al 25 jaar dé rijschool van Den Haag en omstreken. Kwaliteit, structuur en persoonlijke aandacht staan centraal.
@@ -186,7 +186,7 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
           </div>
           
           <div className="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-slate-500">
-            <p>&copy; {new Date().getFullYear()} Elite Drive. Alle rechten voorbehouden.</p>
+            <p>&copy; {new Date().getFullYear()} Driving School. Alle rechten voorbehouden.</p>
             <div className="flex gap-6 mt-4 md:mt-0">
               <span className="hover:text-slate-300 cursor-pointer">Privacybeleid</span>
               <span className="hover:text-slate-300 cursor-pointer">Algemene Voorwaarden</span>

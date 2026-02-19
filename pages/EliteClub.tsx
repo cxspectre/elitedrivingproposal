@@ -18,7 +18,7 @@ const EliteClub: React.FC = () => {
         <SectionHeader title="Elite Club" subtitle="Wall of Fame" />
         
         <p className="text-center text-slate-400 max-w-2xl mx-auto -mt-8 mb-16">
-          Trots op onze leerlingen! Zij hebben hun rijbewijs gehaald bij Elite Drive. 
+          Trots op onze leerlingen! Zij hebben hun rijbewijs gehaald bij Driving School. 
           Ben jij de volgende die we hier mogen feliciteren?
         </p>
 

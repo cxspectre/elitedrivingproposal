@@ -53,7 +53,7 @@ export const TESTIMONIALS: Testimonial[] = [
     id: '2',
     name: 'Mark Jansen',
     date: 'Feb 2024',
-    text: 'De spoedcursus gedaan in 10 dagen. Intensief maar perfect geregeld. Bedankt Elite Drive!',
+    text: 'De spoedcursus gedaan in 10 dagen. Intensief maar perfect geregeld. Bedankt Driving School!',
     passed: true,
     city: 'Rijswijk',
     image: 'https://placehold.co/150x150/1e293b/cbd5e1?text=Mark',
